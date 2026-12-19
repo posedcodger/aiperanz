@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Aiperanz</string>
+    <string name="access_desc">Permette all\'assistente vocale di inviare i messaggi WhatsApp e di attivarsi tenendo premuti insieme i due tasti del volume.</string>
+</resources>
